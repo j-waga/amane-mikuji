@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>天音の迷いみくじ｜無料のおみくじ占い</title>
+<meta name="description" content="迷いを一つ選んで、くじを引く。今週やることが、一つだけ決まります。易・姓名判断・数秘・九星・干支・バイオリズム・暦を元にした、無料のおみくじ占いです。">
+<link rel="canonical" href="https://j-waga.github.io/amane-mikuji/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="天音の迷いみくじ"><meta property="og:title" content="天音の迷いみくじ"><meta property="og:description" content="迷いを一つ選んで、くじを引く。今週やることが、一つだけ決まります。"><meta property="og:url" content="https://j-waga.github.io/amane-mikuji/"><meta property="og:image" content="https://j-waga.github.io/amane-mikuji/ogp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="窓辺でほほえむ天音（AI）と、赤いみくじ筒。天音の迷いみくじ"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f4,#0f2023);--panel:light-dark(#fff,#18302f);--ink:light-dark(#14302f,#e7f0ec);--sub:light-dark(#4c6664,#a5bdb8);--line:light-dark(#c9d8d4,#2f4c4a);--teal:light-dark(#1b5551,#8fd0c4);--onteal:light-dark(#fff,#0f2023);--red:light-dark(#b83227,#ff8f7f);--mine:light-dark(#dcebe6,#234643)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3,button,legend,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Noto Sans JP",sans-serif;font-weight:700}
+main{max-width:720px;margin:0 auto;padding:20px 16px 64px}
+h2{font-size:22px;line-height:1.4;margin:0 0 12px}h2:focus{outline:none}
+p{margin:0 0 12px}.small{font-size:14px;color:var(--sub);line-height:1.7}
+button,input{font-size:16px;color:inherit}
+button{min-height:46px;padding:8px 20px;border-radius:23px;border:1.5px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+button.main{background:var(--teal);color:var(--onteal)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+a{color:var(--teal)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+/* 天音 */
+:root{--ba:#6a4431;--ba2:#54331f;--fuda:#f3dfc0}
+.scene{background:var(--ba);color:#fff;overflow:hidden}
+.in{max-width:752px;margin:0 auto;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:end}
+.e{position:relative;margin:0;align-self:stretch}.e img{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;object-position:50% 20%}
+.e video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.e video[hidden]{display:none}
+#koe{position:absolute;right:10px;top:10px;min-height:44px;padding:6px 16px;border:0;background:#fffdf6;color:#5a2a1c;font-weight:700;box-shadow:0 2px 8px #0005}#koe[hidden],.serif[hidden]{display:none}
+.e figcaption{position:absolute;left:0;bottom:0;background:#000a;color:#fff;font-size:13px;line-height:1.5;padding:2px 10px}
+.t{padding:20px 16px 20px 24px}.t h1{margin:0;font-size:clamp(30px,7vw,40px);line-height:1.15}.t p{margin:8px 0 0;font-size:15px;line-height:1.65}
+.t .serif{position:relative;background:#fff;color:#3a1d18;border-radius:16px;padding:10px 14px;margin:0 0 16px;font:700 16px/1.6 "Zen Maru Gothic","Noto Sans JP",sans-serif}
+.serif::before{content:"";position:absolute;left:-9px;bottom:16px;border:solid transparent;border-width:7px 10px 7px 0;border-right-color:#fff}
+#tsu{display:block;flex:none;width:92px;height:150px;overflow:visible;margin-top:-22px}
+.dai{background:var(--ba2);height:12px}
+.t .moto{margin:14px 0 0;padding-top:10px;border-top:1px solid #fff6;font:700 16px/1.6 "Zen Maru Gothic","Noto Sans JP",sans-serif}.moto span{display:block;font:400 14px/1.6 "Zen Kaku Gothic New","Noto Sans JP",sans-serif}
+.yoko{display:flex;gap:16px;align-items:flex-end;margin-top:12px}.yoko p{margin:0}
+#tsutsu{transform-origin:46px 140px}#bou{transform:translateY(56px);transition:transform .5s ease-out}
+.furu #tsutsu{animation:furu .34s ease-in-out 5}.deta #bou{transform:none}
+@keyframes furu{0%,100%{transform:none}25%{transform:translateY(-6px) rotate(-9deg)}75%{transform:translateY(-6px) rotate(9deg)}}
+@media(max-width:600px){.in{grid-template-columns:minmax(0,1fr)}.e img{min-height:0;height:min(76vw,330px)}.e figcaption{bottom:auto;top:0}.t{padding:0 16px 16px}.t .serif{margin:-26px 0 14px}.serif::before{left:28px;top:-9px;bottom:auto;border-width:0 8px 10px;border-color:transparent transparent #fff}}
+.kao{display:flex;gap:12px;align-items:flex-start}.kao img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+/* 重ねた占い */
+.hoshi h3{font-size:17px;margin:20px 0 6px;color:var(--teal)}.hoshi p{margin:0 0 10px}
+.mei{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:16px}.mei dt{font-weight:700;color:var(--teal)}.mei dd{margin:0}
+.nen{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:12px 0 2px;padding:0;list-style:none;text-align:center}.nen li{padding:8px 2px;border-radius:10px;background:var(--mine);line-height:1.4;font-size:13px}.nen strong{display:block;font-size:15px;white-space:nowrap}.nen .now{background:var(--teal);color:var(--onteal)}
+.kin .koyomi{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;max-width:560px}.koyomi>span{min-height:44px;display:grid;place-items:center;font-size:15px;color:var(--sub)}.koyomi>.yo{min-height:24px;font-size:13px}.koyomi .sugi{opacity:.45}
+.koyomi button{min-height:44px;min-width:0;padding:0;border:0;border-radius:10px;background:var(--mine);color:var(--teal);font:700 16px/1.2 "Zen Kaku Gothic New","Noto Sans JP",sans-serif}.koyomi button.tsuyoi{background:var(--red);color:var(--onteal)}.koyomi button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-1px}.koyomi .kyo{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.hanrei{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0;font-size:14px;color:var(--sub)}.hanrei i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px;background:var(--mine);border:1px solid var(--line)}.hanrei .tsuyoi{background:var(--red);border-color:var(--red)}
+.tsugi{font-size:20px;font-weight:700;margin:4px 0 2px;line-height:1.5}
+.mutsu{padding-left:1.5em;margin:12px 0}.mutsu li{margin:0 0 10px;line-height:1.7}
+.gun{font-size:17px;margin:18px 0 8px;color:var(--teal)}
+.bwrap{max-width:560px}.bio{display:block;width:100%;height:auto;touch-action:pan-y;cursor:ew-resize}
+.kiri{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:var(--mine)}.kiri button{min-height:44px;border:0;border-radius:10px;background:none;color:var(--ink);font:700 16px "Zen Kaku Gothic New","Noto Sans JP",sans-serif;cursor:pointer}.kiri [aria-pressed=true]{background:var(--teal);color:var(--onteal)}
+.okuri{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:8px 0 4px;text-align:center;font-size:15px;line-height:1.4}.okuri button{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--teal);font-size:20px;cursor:pointer}
+.bwrap input[type=range]{display:block;width:calc(80% + 22px);margin:0 0 6px calc(2.67% - 11px);height:44px;accent-color:var(--teal);padding:0;min-height:0;border:0;background:none}
+.yomi{border-radius:12px;background:var(--mine);padding:12px 14px;margin:0 0 12px;line-height:1.7}.yomi b{display:block}.yomi dl{display:grid;grid-template-columns:auto 1fr;gap:0 12px;margin:4px 0}.yomi dt{font-weight:700;color:var(--c)}.yomi dd{margin:0}.yomi p{margin:4px 0 0}.bio text{font:700 13px "Zen Kaku Gothic New",sans-serif}.b0{--c:var(--teal)}.b1{--c:var(--red)}.b2{--c:light-dark(#8a5a00,#f0bd62)}.bio path{fill:none;stroke:var(--c);stroke-width:2.5}.bio .t{fill:var(--c)}.bio line{stroke:var(--line)}.bio .d{fill:var(--sub);font-weight:400}
+.un{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;align-items:end;height:92px;margin:12px 0 8px;padding:0;list-style:none;font-size:13px;text-align:center;line-height:1.5}.un i{display:block;border-radius:5px 5px 0 0;background:var(--mine)}.un .now i{background:var(--teal)}.un .top i{background:var(--red)}
+/* えらぶ */
+fieldset{border:0;margin:0 0 20px;padding:0}legend{padding:0;font-size:22px;line-height:1.4;margin-bottom:12px}
+.mayoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px}
+.mayoi label{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 14px;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;cursor:pointer;line-height:1.45}
+.mayoi input{appearance:none;flex:none;width:20px;height:20px;margin:0;border:2px solid var(--teal);border-radius:50%}
+.mayoi input:checked{background:var(--red);border-color:var(--red);box-shadow:inset 0 0 0 4px var(--panel)}
+.mayoi label:has(:checked){border-color:var(--red);font-weight:700}.mayoi label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.who{background:var(--mine);border-radius:18px;padding:16px;margin-bottom:20px}.who h3{margin:0;font-size:17px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:10px}
+.two label{display:block;font-weight:700;font-size:15px}.two input{display:block;width:100%;height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);font-family:inherit}
+#hiku{width:100%;min-height:58px;border-radius:29px;font-size:20px;background:#b83227;border-color:#b83227;color:#fff}#hiku:disabled{opacity:.6}
+#err{color:var(--red);font-weight:700;margin:8px 0 0}
+.link{border:0;padding:8px 0;border-radius:4px;text-decoration:underline;font-size:15px}
+/* みくじの紙 */
+.kami{background:#fffdf6;color:#3a1d18;border:2px solid #b83227;outline:1px solid #b83227;outline-offset:-8px;padding:24px 22px;display:grid;grid-template-columns:auto 1fr;gap:22px;margin:0 0 18px}
+.tate{writing-mode:vertical-rl;border-right:0;border-left:1px solid #b83227;padding-left:16px;display:flex;align-items:center;gap:14px;order:2;justify-self:end}
+.kami{grid-template-columns:1fr auto}
+.tate b{font:700 clamp(38px,10vw,56px)/1.1 "Zen Maru Gothic",sans-serif;color:#b83227}.tate span{font-size:15px;line-height:1.5}
+.kami h2{color:#3a1d18;margin-bottom:6px}.kami h3{font-size:15px;color:#b83227;margin:16px 0 2px}.kami p{margin:0}
+.konshu{grid-column:1/-1;order:3;background:#b83227;color:#fff;margin:0 -10px -10px;padding:18px 18px 20px}
+.konshu h3{color:#fff;margin:0 0 4px;font-size:16px}.konshu .yaru{font:700 clamp(20px,5vw,25px)/1.6 "Zen Maru Gothic","Noto Sans JP",sans-serif}.konshu .hi{margin-top:10px;font-size:15px}
+.box{background:var(--panel);border-radius:18px;padding:18px 16px;margin:0 0 18px}.box h3{margin:0 0 4px;font-size:18px}.box p:last-child{margin-bottom:0}
+.care{border:2px solid var(--red)}.care a.tel{font-size:22px;font-weight:700;color:var(--red)}
+footer{font-size:14px;color:var(--sub);line-height:1.7;border-top:1px solid var(--line);margin-top:28px;padding-top:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="scene" id="scene"><div class="in">
+<figure class="e"><img src="amane.jpg" width="756" height="846" alt="天音。生成りのニットを着て、窓辺でカップを持ち、こちらを見てほほえんでいる"><video id="kv" playsinline preload="none" hidden></video><figcaption>天音（AI）</figcaption><button type="button" id="koe" hidden>声を聞く</button></figure>
+<div class="t"><p class="serif" id="fuki">天音です。いま、何に迷っていますか。</p><h1>天音の迷いみくじ</h1>
+<div class="yoko"><svg id="tsu" viewBox="0 0 92 150" role="img" aria-label="赤いみくじ筒">
+<defs><linearGradient id="aka" x1="0" x2="1"><stop offset="0" stop-color="#e2584a"/><stop offset=".55" stop-color="#c8402f"/><stop offset="1" stop-color="#93261c"/></linearGradient><clipPath id="kuchi"><rect x="0" y="-20" width="92" height="59"/></clipPath></defs>
+<ellipse cx="50" cy="144" rx="38" ry="5" fill="#0004"/>
+<g id="tsutsu"><g clip-path="url(#kuchi)"><g id="bou"><rect x="41" y="-14" width="10" height="90" rx="2" fill="#ecd3a4"/><rect x="41" y="-14" width="10" height="11" rx="2" fill="#b83227"/></g></g>
+<path d="M14 42L26 36H66L78 42V138L66 145H26L14 138Z" fill="url(#aka)"/><path d="M14 42L26 36H66L78 42 66 48H26Z" fill="#ef8172"/><ellipse cx="46" cy="42" rx="8" ry="2.8" fill="#4b120d"/><path d="M26 48V145M66 48V145" stroke="#93261c"/><path d="M14 54L26 60H66L78 54V59L66 65H26L14 59ZM14 128L26 134H66L78 128V133L66 139H26L14 133Z" fill="#e9c46a"/><rect x="34" y="70" width="24" height="58" fill="#fffdf6"/><text text-anchor="middle" font-size="16" font-weight="700" fill="#b83227" font-family="Zen Maru Gothic,sans-serif"><tspan x="46" y="87">迷</tspan><tspan x="46" y="104">い</tspan><tspan x="46" y="121">籤</tspan></text></g></svg>
+<p>迷いを一つ選んで、くじを引く。今週やることが、一つだけ決まります。</p></div>
+<p class="moto">沢山の占いを元にしています<span>易・姓名判断・数秘・九星・干支・バイオリズム・運気・暦</span></p></div>
+</div><div class="dai"></div></header>
+<main id="m">
+<noscript>このページは、JavaScriptを使える設定で開いてください。</noscript>
+<div id="v"></div>
+<footer>天音はAIの占い師です。くじは、昔からある「易」という占いです。64枚の中から1枚が出ます。同じ迷いで引き直した時は、もう出た「今週やること」は出しません。お名前と生年月日を入れた時は、姓名判断・数秘・九星・干支・バイオリズム（体23日・気持ち28日・考え33日）・運気を計算して重ねます。文章はあらかじめ用意したものです。占いなので、考える手がかりとしてお使いください。決めるのは、あなたです。病気・法律のこと、投資や借り入れをするかどうかは占いません。<br><br>迷いの分け方は、アメリカの人たちの大きな決断を9つの分野・58の種類に整理した研究を参考にしました。その研究で多かったのは、新しい仕事を始める、結婚する、学位をめざす、子どもを持つ、家を買う、の5つです。日本語の言い方と「今週やること」は、このページで作ったものです。くじが当たることを示す研究ではありません。<br>出典：Adrian R. Camilleri「An investigation of big life decisions」<i>Judgment and Decision Making</i> 18, e32（2023年・<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>）<a href="https://doi.org/10.1017/jdm.2023.30" target="_blank" rel="noopener">doi.org/10.1017/jdm.2023.30</a><br>金運の日：一粒万倍日と天赦日は国立国会図書館「日本の暦」（<a href="https://www.ndl.go.jp/koyomi/chapter3/s6.html" target="_blank" rel="noopener">一粒万倍日</a>・<a href="https://www.ndl.go.jp/koyomi/chapter3/s5.html" target="_blank" rel="noopener">天赦日</a>）の説明による。寅の日と巳の日は、昔からの言い伝え。日付はこのページで計算<br>画数：KANJIDIC（<a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener">EDRDG・CC BY-SA</a>）<br>見に来た人の数と、無料肌診断が押された回数を数えるために、Googleアナリティクス（Cookieを使います）を入れています。お名前・生年月日・選んだ迷いは送りません。（<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleでの情報の扱い</a>）</footer>
+<p class="small" style="margin:20px 0 0;text-align:center;font-size:13px">肌の迷いは、占いではなく成分で選びます　<a id="shindan" href="https://glow.stats-log.net/glow_skin_diagnosis.html" target="_blank" rel="noopener">無料肌診断</a></p>
+</main>
+<script src="kaku.js"></script><script src="meishiki.js"></script><script src="kin.js"></script><script src="uranai.js"></script><script src="kuji.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),V=$("v"),K=window.KUJI,U=window.URANAI,KEY="amane_mayoi_mikuji",WEEK=7*864e5;
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p))a in e?e[a]=v:e.setAttribute(a,v);e.append(...k.flat().filter(x=>x!=null));return e};
+const btn=(t,f,c)=>el("button",{type:"button",textContent:t,onclick:f,className:c||""});
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,nap=ms=>new Promise(r=>setTimeout(r,calm?0:ms));
+const kao=t=>el("div",{className:"kao"},el("img",{src:"kao.jpg",alt:"",width:52,height:52}),el("p",{textContent:t}));
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v));return true}catch(e){return false}},del(){try{localStorage.removeItem(KEY)}catch(e){}}};
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+let s={v:"erabu",mayoi:"",sei:"",na:"",umare:"",n:0,hi:"",toki:0,kotae:""};
+const M=()=>K.MAYOI.find(x=>x.id===s.mayoi),yobi=()=>s.na?s.na+"さん、":"";
+
+const nyu=(id,n,type)=>el("label",{},n,el("input",{id,type,autocomplete:"off",value:s[id],...(type==="date"?{min:"1920-01-01",max:ymd(new Date())}:{maxLength:8}),oninput:e=>s[id]=e.target.value.replace(/[\s　]/g,"")}));
+const okBirth=()=>/^\d{4}-\d\d-\d\d$/.test(s.umare)&&s.umare>="1920-01-01"&&s.umare<=ymd(new Date());
+function erabu(){
+  const f=el("form",{onsubmit:e=>{e.preventDefault();hiku()}},
+    el("fieldset",{},el("legend",{textContent:"いま、いちばん近い迷いは？"}),el("p",{className:"small",textContent:"人生の大きな決断を整理した研究を参考に、16に分けました。"}),["恋","仕事","お金","人","自分"].map(g=>el("div",{role:"group",ariaLabel:g},el("h3",{className:"gun",textContent:g}),el("div",{className:"mayoi"},K.MAYOI.filter(x=>x.g===g).map(x=>el("label",{},el("input",{type:"radio",name:"mayoi",id:"m_"+x.id,value:x.id,checked:s.mayoi===x.id,onchange:()=>{s.mayoi=x.id;$("err").textContent=""}}),x.na)))))),
+    el("div",{className:"who"},el("h3",{className:"maru",textContent:"お名前と生年月日（入れなくても引けます）"}),el("p",{className:"small",style:"margin:0",textContent:"入れると、くじの易に、姓名判断・数秘・九星・干支・バイオリズム・運気を重ねて占います。どこにも送りません。"}),
+      el("div",{className:"two"},nyu("sei","姓","text"),nyu("na","名","text"),nyu("umare","生年月日","date"))),
+    el("button",{id:"hiku",textContent:"くじを引く"}),el("p",{id:"err",role:"alert"}),el("p",{className:"small",textContent:"おみくじと同じです。引くたびに、64枚の中から1枚が出ます。"}),
+    btn("つらくて、選ぶどころではない時は",()=>go("care"),"link"));
+  return[f];
+}
+// ---- 引き直し：同じ迷いでは、出た「今週やること」を二度出さない。6つ出たら終わり。1週間たつと、最後の1つだけ除いて引ける ----
+let furi=false;
+function deta_(m){const q=(s.mi||{})[m];return!q||!Array.isArray(q.k)?[]:q.k.length===6&&Date.now()-q.t>=WEEK?q.k.slice(-1):q.k}
+function zenbu(){
+  const x=M();return[el("div",{className:"box"},el("h2",{id:"midashi",tabIndex:-1,textContent:"この迷いのくじは、6つとも出ました"}),el("p",{textContent:`迷いは「${x.na}」。これ以上引いても、新しい答えは出ません。今週は、次の中からいちばん気になった一つだけをやってみてください。`}),
+    el("ol",{className:"mutsu"},deta_(s.mayoi).map(k=>el("li",{textContent:x.y[k]}))),el("p",{className:"small",textContent:"同じ迷いは、1週間たったらまた引けます。"})),btn("別の迷いで引く",modoru)]}
+async function hiku(){
+  if(!s.mayoi){$("err").textContent="迷いを一つ選んでください。";$("m_"+K.MAYOI[0].id).focus();return}
+  if(furi)return;const de=deta_(s.mayoi);if(de.length===6)return go("zenbu");
+  furi=true;const b=$("hiku")||$("mou");if(b){b.disabled=true;b.textContent="くじを振っています"}
+  let c;do c=U.cast();while(de.includes(K.mukiOf(c.n))); // もう出た向きは出さない
+  s.mi={...s.mi,[s.mayoi]:{k:[...de,K.mukiOf(c.n)],t:Date.now()}};
+  s.n=c.n;s.toki=Date.now();s.kotae="";s.hi="";
+  if(okBirth())s.hi=U.yomu(s.umare,new Date()).hi[K.HI[K.mukiOf(c.n)][0]];
+  const S=$("scene");S.classList.remove("deta");S.scrollIntoView({block:"start",behavior:calm?"auto":"smooth"});S.classList.add("furu");await nap(1750);S.classList.remove("furu");S.classList.add("deta");await nap(850);furi=false;go("deta");
+}
+function kami(){
+  const x=M(),h=U.HEX[s.n],k=K.mukiOf(s.n);
+  return el("article",{className:"kami"},
+    el("div",{},el("h2",{id:"midashi",tabIndex:-1,textContent:yobi()+"「"+h[1]+"」のくじです"}),el("p",{textContent:h[2]+"。"}),el("h3",{textContent:"あなたの迷い"}),el("p",{textContent:x.na}),el("h3",{textContent:"天音から"}),kao(x.mi)),
+    el("div",{className:"tate"},el("span",{textContent:"第"+kan(s.n)+"番"}),el("b",{textContent:h[0]}),el("span",{textContent:K.YOMI[s.n-1]})),
+    el("div",{className:"konshu"},el("h3",{textContent:`今週は「${K.SHU[k]}」週。やることは、これ一つ`}),el("p",{className:"yaru",textContent:x.y[k]}),
+      s.hi?el("p",{className:"hi",textContent:`始めるのに向く日は、${s.hi}。${K.HI[k][1]}の波が、この一週間でいちばん高い日です。`}):null,s.v==="deta"&&okBirth()?kotsu():null));
+}
+const kan=n=>{const d="〇一二三四五六七八九",t=Math.floor(n/10),o=n%10;return(t?(t>1?d[t]:"")+"十":"")+(o?d[o]:"")};
+const kotsu=()=>{const n=MEI.kantei(s.sei,s.na,s.umare,new Date()).lp;return el("p",{className:"hi",textContent:`数秘${n.n}番「${n.na}」のあなたは、${K.KOTSU[n.n]}`})};
+// ---- 沢山の占いを重ねる（計算は試作のまま。meishiki.js と uranai.js） ----
+function hoshi(){
+  const P=x=>el("p",{textContent:x}),H=x=>el("h3",{textContent:x}),d=el("dl",{className:"mei"}),add=(a,b)=>d.append(el("dt",{textContent:a}),el("dd",{textContent:b}));
+  const birth=okBirth(),namae=s.sei&&s.na;if(!birth&&!namae)return null;
+  const now=new Date(),sm=MEI.seimei(s.sei,s.na),k=birth?MEI.kantei(s.sei,s.na,s.umare,now):null;
+  if(namae)add("姓名判断",sm.v?Object.entries(sm.v).map(([a,n])=>a+n).join("・")+"画":"画数を数えられない字がありました");
+  if(k){add("数秘",k.lp.n+"番「"+k.lp.na+"」");add("九星",k.kyu.na);add("干支",k.eto+"（"+k.etoYomi+"）")}
+  add("易",`第${s.n}番「${U.HEX[s.n][0]}」`);
+  const b=el("section",{className:"box hoshi"},el("h2",{textContent:"占いを重ねて見た、いまのあなた"}),d);
+  if(!k){b.append(el("p",{className:"small",textContent:"生年月日も入れると、数秘・九星・干支・バイオリズム・運気も出ます。"}));return b}
+  const u=U.yomu(s.umare,now);
+  b.append(...k.hanashi.map(P),el("ol",{className:"nen","aria-label":"年の流れ"},k.nagare.map((q,i)=>el("li",{className:i===2?"now":""},i===2?"今年":q.y+"年",el("strong",{textContent:q.na})))),
+    H("バイオリズム"),nami(u),H("運気の流れ"),
+    el("ol",{className:"un","aria-label":"運気の流れ"},u.tsuki.map((x,i)=>el("li",{className:i===0?"now":x===u.best?"top":""},el("i",{style:`height:${Math.round(x.s*13)}px`}),i===0?"今月":x.m+"月"))),P(u.un),H("気をつける日"),P(u.chui+"。"));
+  return b}
+// ---- 動かせるバイオリズム（波の計算は uranai.js の v(k)。k＝今日から何日目） ----
+const NAKA=["体","気持ち","考え"],TAKAI=["体を使う用事は、この日に入れると楽です。","話したい人がいるなら、この日が向いています。","決めごとや調べものは、この日が向いています。"],HIKUI=["体は無理をせず、早めに休んでください。","気持ちのほうは、返事を短くしておけば大丈夫です。","大事な返事は、ひと晩おいてください。"];
+// ---- 金運のいい日とされる日（暦の計算は kin.js） ----
+const KIN_I={"天赦日":"天が万物を許す日とされ、何をするにもよいとされます。一年に数日だけです。","一粒万倍日":"一粒のもみが万倍に実るという日。始めることや、お金を出すことによいとされます。借りたものも増えるとされ、借金は避ける日です。","己巳の日":"60日に一度の、特別な巳の日。金運の神様とされる弁財天へのお参りによいとされます。","巳の日":"弁財天の使いとされるヘビの日。金運のお参りによいとされます。","寅の日":"虎は千里を行って千里を帰る、という言い伝えから、出したお金が戻ってくる日とされます。"};
+function kinun(){
+  const now=new Date(),D=k=>new Date(now.getFullYear(),now.getMonth(),now.getDate()+k),H=d=>`${d.getMonth()+1}月${d.getDate()}日（${"日月火水木金土"[d.getDay()]}）`,tsuyoi=n=>n.length>1||n.includes("天赦日")||n.includes("己巳の日");
+  const iru=[];for(let k=0;k<=60;k++){const n=KIN.hi(D(k));if(n.length)iru.push({k,n})}
+  const sugu=iru[0],tk=iru.find(x=>tsuyoi(x.n)),kai=el("div",{className:"yomi"}),dai=el("span",{}),g=el("div",{className:"koyomi"});kai.setAttribute("aria-live","polite");
+  let z=0,era=ymd(D(sugu.k));
+  const setsu=d=>kai.replaceChildren(el("b",{textContent:H(d)}),...KIN.hi(d).map(n=>el("p",{},el("strong",{textContent:n+"　"}),KIN_I[n])));
+  function kaku(){
+    const s=new Date(now.getFullYear(),now.getMonth()+z,1),n=new Date(s.getFullYear(),s.getMonth()+1,0).getDate(),c=[..."日月火水木金土"].map(x=>el("span",{className:"yo",textContent:x}));
+    dai.textContent=`${s.getFullYear()}年${s.getMonth()+1}月`;for(let i=0;i<s.getDay();i++)c.push(el("span",{}));
+    for(let i=1;i<=n;i++){const d=new Date(s.getFullYear(),s.getMonth(),i),q=KIN.hi(d),y=ymd(d),su=(y<ymd(now)?" sugi":"")+(y===ymd(now)?" kyo":"");
+      if(!q.length)c.push(el("span",{className:su.trim(),textContent:i}));
+      else{const b=el("button",{type:"button",className:(tsuyoi(q)?"tsuyoi":"")+su,textContent:i,ariaLabel:H(d)+" "+q.join("・"),onclick:()=>{era=y;g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));setsu(d)}});b.setAttribute("aria-pressed",y===era);c.push(b)}}
+    g.replaceChildren(...c)}
+  const ok=(d,s,l)=>el("button",{type:"button",textContent:s,ariaLabel:l,onclick:()=>{z+=d;kaku()}});
+  kaku();setsu(D(sugu.k));
+  let anata=null;if(okBirth()){ // 金運の点の重みは、今の占いページと同じ（考え5・体3・気持ち1）
+    const[a,b,c]=U.yomu(s.umare,now).nami,ten=k=>c.v(k)*.5+a.v(k)*.3+b.v(k)*.1,best=iru.filter(x=>x.k<=30).reduce((p,q)=>ten(q.k)>ten(p.k)?q:p);
+    anata=el("p",{},el("strong",{textContent:"あなたに合う日　"}),`${H(D(best.k))}・${best.n.join("と")}。30日以内の金運の日のうち、あなたのバイオリズムがいちばんよい日です。`)}
+  return el("section",{className:"box kin"},el("h2",{textContent:"金運のいい日"}),el("p",{className:"small",style:"margin:0",textContent:"昔からの暦で、金運によいとされる日です。"}),
+    el("p",{className:"tsugi",textContent:`${sugu.k?"次は":"今日です。"}${H(D(sugu.k))}・${sugu.n.join("と")}`}),
+    tk&&tk!==sugu?el("p",{style:"margin:0 0 8px",textContent:`とくによいとされる日は、${H(D(tk.k))}・${tk.n.join("と")}`}):null,anata,
+    el("div",{className:"okuri",style:"max-width:560px"},ok(-1,"‹","前の月"),dai,ok(1,"›","次の月")),g,
+    el("div",{className:"hanrei"},el("span",{},el("i",{}),"金運の日"),el("span",{},el("i",{className:"tsuyoi"}),"とくによい日（重なる日・天赦日・己巳の日）"),el("span",{textContent:"日を押すと、わけが出ます"})),kai,
+    el("p",{className:"small",style:"margin:0",textContent:"財布をおろす、貯金を始める、お参りに行くなど、もう決めたことの日取りに使ってください。買い物や投資を決める理由にはしないでください。"}))}
+function nami(un){
+  const now=new Date(),hi=k=>new Date(now.getFullYear(),now.getMonth(),now.getDate()+k),yb=d=>"日月火水木金土"[d.getDay()],H=k=>{const d=hi(k);return `${d.getMonth()+1}月${d.getDate()}日（${yb(d)}）`};
+  const kara=d=>Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+  const w=300,h=164,y=v=>80-v*50,g0=(t,o,c)=>{const e=document.createElementNS("http://www.w3.org/2000/svg",t);for(const k in o)e.setAttribute(k,o[k]);if(c)e.textContent=c;return e};
+  let mode="hi",zure=0,A=0,B=0,k=0;
+  const svg=g0("svg",{viewBox:`0 0 ${w} ${h}`,class:"bio","aria-hidden":"true"}),sl=el("input",{type:"range",step:1,ariaLabel:"見る日を動かす",oninput:()=>{k=+sl.value;kaku()}}),dai=el("span",{}),yomi=el("div",{className:"yomi"});
+  yomi.setAttribute("aria-live","polite");
+  const x=q=>8+(q-A)/(B-A)*240,toDay=e=>{const b=svg.getBoundingClientRect();return Math.min(B,Math.max(A,Math.round(A+((e.clientX-b.left)/b.width*w-8)/240*(B-A))))};
+  const ugoku=e=>{const q=toDay(e);if(q!==k){k=q;sl.value=k;kaku()}};
+  svg.addEventListener("pointerdown",e=>{svg.setPointerCapture(e.pointerId);ugoku(e)});svg.addEventListener("pointermove",e=>{if(e.buttons)ugoku(e)});
+  const takasa=(n,q)=>{const v=n.v(q),up=n.v(q+.5)>n.v(q-.5);return(v>.9?"いちばん高いころ":v>.35?"高め":v>-.35?"まんなか":v>-.9?"低め":"いちばん低いころ")+(Math.abs(v)>.9?"":up?"・上り":"・下り")};
+  function han(){ // 見る期間。今日＝前後3日、今週＝その日から7日、今月＝1日から月末
+    if(mode==="hi"){k=zure;A=k-3;B=k+3}else if(mode==="shu"){A=zure*7;B=A+6;k=A}
+    else{const s=new Date(now.getFullYear(),now.getMonth()+zure,1),e=new Date(now.getFullYear(),now.getMonth()+zure+1,0);A=kara(s);B=kara(e);k=zure?A:0}
+    const s=hi(A);dai.textContent=mode==="hi"?(zure===0?"今日　":zure===1?"明日　":zure===-1?"昨日　":"")+H(zure):mode==="shu"?`${zure?"":"今日から7日　"}${H(A)}〜${H(B)}`:`${s.getFullYear()}年${s.getMonth()+1}月`;
+    sl.min=A;sl.max=B;sl.value=k;kaku()}
+  function kaku(){
+    const p=[g0("line",{x1:8,x2:248,y1:80,y2:80})];
+    for(let q=A;q<=B;q++){const d=hi(q);if(mode==="tsuki"?(d.getDate()-1)%7===0:true)p.push(g0("text",{x:x(q),y:158,class:"d","text-anchor":q===A?"start":q===B&&mode!=="tsuki"?"end":"middle",style:"font-size:12px"},mode==="tsuki"?d.getDate()+"日":d.getDate()+yb(d)))}
+    if(A<=0&&B>=0)p.push(g0("line",{x1:x(0),x2:x(0),y1:20,y2:142,"stroke-dasharray":"3 3"}),g0("text",{x:Math.max(20,x(0)),y:13,class:"d","text-anchor":"middle"},"今日"));
+    p.push(g0("line",{x1:x(k),x2:x(k),y1:20,y2:142,style:"stroke:var(--sub);stroke-width:2"}));
+    const ys=un.nami.map((n,i)=>({i,y:y(n.v(B))})).sort((a,b)=>a.y-b.y);ys.forEach((q,j)=>{if(j&&q.y-ys[j-1].y<17)q.y=ys[j-1].y+17});
+    un.nami.forEach((n,i)=>{const c=g0("g",{class:"b"+i});let s="";const dq=(B-A)/60;for(let j=0;j<=60;j++){const q=A+j*dq;s+=(j?"L":"M")+x(q).toFixed(1)+" "+y(n.v(q)).toFixed(1)}c.append(g0("path",{d:s}),g0("circle",{cx:x(k),cy:y(n.v(k)),r:5,class:"t"}),g0("text",{x:252,y:ys.find(q=>q.i===i).y+4,class:"t"},NAKA[i]));p.push(c)});
+    svg.replaceChildren(...p);
+    const v=un.nami.map(n=>n.v(k)),hiI=v.indexOf(Math.max(...v)),loI=v.indexOf(Math.min(...v)),dl=el("dl",{});
+    un.nami.forEach((n,i)=>dl.append(el("dt",{className:"b"+i,textContent:NAKA[i]}),el("dd",{textContent:takasa(n,k)})));
+    const hito=k<0?"過ぎた日です。この日はどうだったか、思い出してみてください。":[v[hiI]>.35?TAKAI[hiI]:"",v[loI]<-.35?HIKUI[loI]:""].join("")||"どれも大きくは動かない日です。いつもどおりで大丈夫です。";
+    yomi.replaceChildren(el("b",{textContent:H(k)+(k===0?"・今日":"")}),dl,el("p",{textContent:hito}));
+    sl.setAttribute("aria-valuetext",H(k));
+    if(mode!=="hi"){const top=n=>{let m=A;for(let q=A;q<=B;q++)if(n.v(q)>n.v(m))m=q;return m};yomi.append(el("p",{className:"small",textContent:`${mode==="shu"?"この7日":"この月"}でいちばん高い日：${un.nami.map((n,i)=>NAKA[i]+" "+H(top(n))).join("、")}`}))}
+  }
+  const bs=[["hi","今日"],["shu","今週"],["tsuki","今月"]].map(([m,na])=>{const b=el("button",{type:"button",textContent:na,onclick:()=>{mode=m;zure=0;osu()}});b.m=m;return b});
+  const osu=()=>{bs.forEach(b=>b.setAttribute("aria-pressed",b.m===mode));han()};
+  const ok=(d,s,l)=>el("button",{type:"button",textContent:s,ariaLabel:l,onclick:()=>{zure+=d;han()}});
+  osu();
+  return el("div",{className:"bwrap"},el("div",{className:"kiri"},...bs),el("div",{className:"okuri"},ok(-1,"‹","前へ"),dai,ok(1,"›","次へ")),svg,sl,yomi)}
+const HOU=()=>t("法テラス・サポートダイヤル","0570-078374","平日9〜21時、土曜9〜17時（祝日・年末年始は休み）。通話料がかかります");
+const kane=()=>M().g==="お金"?el("div",{className:"box"},el("p",{style:"margin:0 0 8px",textContent:"投資や借り入れをするかどうかは、占いで決めないでください。返済に困っている時は、くじより先に相談を。"}),HOU()):null;
+const hifu=()=>s.mayoi==="hada"?el("p",{className:"small",textContent:"肌の痛みやかゆみが続く時は、先に皮膚科へ。"}):null;
+function deta(){
+  const nokori=6-deta_(s.mayoi).length;
+  const ok=el("div",{className:"box"}),r=store.get(),saved=r&&r.toki===s.toki;
+  const paint=(z,ng)=>ok.replaceChildren(...(z?[el("h3",{textContent:"1週間後に「どうでした？」と聞きます"}),el("p",{textContent:"この端末に残しました。1週間たってからこのページを開くと、天音がこのくじの続きを聞きます。"}),btn("残したものを消す",()=>{store.del();paint(false)})]:
+    [el("h3",{textContent:"1週間後に「どうでした？」と聞いてもいいですか"}),el("p",{textContent:"「はい」を押すと、くじの記録とお名前を、この端末の中だけに残します。生年月日は残しません。いつでも消せます。"}),btn("はい、残してください",()=>{const g=store.set({mayoi:s.mayoi,na:s.na,n:s.n,hi:s.hi,toki:s.toki,mi:s.mi});paint(g,!g)},"main"),ng?el("p",{className:"small",role:"alert",textContent:"この端末には残せませんでした。画面の写真を撮っておいてください。"}):null].filter(Boolean)));
+  paint(saved);
+  return[kami(),hifu(),...(M().g==="お金"?[kinun(),kane(),hoshi()]:[hoshi(),kinun()]),ok,el("div",{className:"row",style:"margin-bottom:18px"},nokori?el("button",{type:"button",id:"mou",textContent:`同じ迷いで引き直す（あと${nokori}つ）`,onclick:hiku}):btn("出た6つを見くらべる",()=>go("zenbu")),btn("別の迷いで引く",modoru))].filter(Boolean);
+}
+function modoru(){s={...s,v:"erabu",mayoi:"",n:0,hi:"",kotae:""};go("erabu")}
+function dou(){
+  const x=M(),k=K.mukiOf(s.n),b=el("div",{className:"box"},el("h2",{id:"midashi",tabIndex:-1,textContent:yobi()+"あれから、どうでした？"}),el("p",{textContent:`迷いは「${x.na}」。引いたのは「${U.HEX[s.n][1]}」のくじでした。`}),el("p",{},"今週やることは、",el("strong",{textContent:"「"+x.y[k].replace(/。$/,"")+"」"}),"でしたね。"),
+    el("div",{className:"row"},Object.keys(K.HENJI).map(a=>{const y=btn(a,()=>{s.kotae=a;go("dou")},s.kotae===a?"main":"");y.setAttribute("aria-pressed",s.kotae===a);return y})));
+  return s.kotae?[b,el("div",{className:"box",role:"status"},el("h3",{textContent:"天音から"}),kao(K.HENJI[s.kotae])),el("div",{className:"row",style:"margin-bottom:18px"},btn("今週のくじを引く",()=>{store.del();modoru()},"main"))]:[b];
+}
+function mada(){
+  const n=Math.max(1,Math.ceil((s.toki+WEEK-Date.now())/864e5));
+  return[el("p",{textContent:`${yobi()}今週のくじは、もう引いてあります。あと${n}日たったら、「どうでした？」と聞きますね。`}),kami(),el("div",{className:"row",style:"margin-bottom:18px"},btn("別の迷いで引く",modoru),btn("残したものを消す",()=>{store.del();modoru()}))];
+}
+const t=(n,no,h)=>el("p",{},n,el("br"),el("a",{className:"tel",href:"tel:"+no.replace(/-/g,""),textContent:no}),el("br"),el("span",{className:"small",textContent:h}));
+function care(){
+  return[el("div",{className:"box care"},el("h2",{id:"midashi",tabIndex:-1,textContent:"くじは引かずに、人に話してください"}),el("p",{textContent:"死にたいほどつらい、暴力を受けている、家にいるのがこわい。そういう時のための電話があります。"}),
+    t("#いのちSOS","0120-061-338","24時間・無料"),t("よりそいホットライン","0120-279-338","24時間・無料（福島県からは 0120-279-226）"),t("DV相談＋（プラス）","0120-279-889","24時間・無料"),
+    el("p",{textContent:"借金の返済で苦しい時は、こちらへ。"}),HOU(),
+    el("p",{textContent:"いますぐ危ない時は、110番か119番へ。"}),el("p",{className:"small"},"ほかの窓口は ",el("a",{href:"https://www.mhlw.go.jp/mamorouyokokoro/",target:"_blank",rel:"noopener",textContent:"厚生労働省「まもろうよ こころ」"}))),btn("最初に戻る",modoru)];
+}
+const GA={erabu,zenbu,deta,dou,mada,care};
+// ---- 天音の声と口パク。動画が届いたら KUCHI にファイル名を書く。空なら「声を聞く」は出ない。音は押した人だけに流す ----
+const KUCHI={ai:"",yaru:"",dou:""},KOTOBA={ai:"天音です。いま、何に迷っていますか。",yaru:"今週やることは、これ一つです。",dou:"あれから、どうでした？"},BA={erabu:"ai",deta:"yaru",mada:"yaru",dou:"dou"};
+const kv=$("kv"),koe=$("koe");
+function tomeru(){kv.pause();kv.hidden=true;koe.textContent="声を聞く"}
+function koeBa(v){const b=BA[v];tomeru();$("fuki").hidden=!b;if(b)$("fuki").textContent=KOTOBA[b];koe.hidden=!(b&&KUCHI[b]);if(!koe.hidden)kv.src=KUCHI[b]}
+koe.onclick=()=>{if(!kv.hidden)return tomeru();koe.textContent="止める";kv.hidden=false;kv.currentTime=0;kv.play().catch(tomeru)};
+kv.onended=tomeru;kv.onerror=()=>{tomeru();koe.hidden=true};
+function go(v,quiet){s.v=v;koeBa(v);V.replaceChildren(...GA[v]());if(v==="erabu"||v==="care")$("scene").classList.remove("deta");if(quiet)return;
+  const h=$("midashi");if(h){h.focus({preventScroll:true});(v==="dou"&&s.kotae?V.children[1]:V).scrollIntoView({block:"start",behavior:calm?"auto":"smooth"})}else scrollTo({top:0})}
+function start(){
+  const r=store.get();if(r&&K.MAYOI.some(x=>x.id===r.mayoi)&&U.HEX[r.n]&&r.toki){s={...s,...r,kotae:""};return go(Date.now()-r.toki>=WEEK?"dou":"mada",true)}
+  go("erabu",true)}
+start();
+}
+</script>
+<iframe id="kazu" src="kazoeru.html" title="来た人の数を数える係" hidden></iframe>
+<script>document.getElementById("shindan").addEventListener("click",()=>{try{document.getElementById("kazu").contentWindow.postMessage("shindan",location.origin)}catch(e){}})</script>
+</body></html>

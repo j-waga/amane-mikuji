@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>天音の道しるべ｜続けるか、変えるか。無料の占い</title>
+<meta name="description" content="続けるか、変えるか。6つの質問に答えると、あなたの迷いの正体と、今週やることが一つ見えてきます。易・姓名判断・数秘・九星・干支・バイオリズムを元にした、無料の占いです。">
+<link rel="canonical" href="https://j-waga.github.io/amane-mikuji/michishirube/"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="天音の道しるべ"><meta property="og:title" content="天音の道しるべ"><meta property="og:description" content="続けるか、変えるか。6つの質問に答えると、あなたの迷いの正体と、今週やることが一つ見えてきます。"><meta property="og:url" content="https://j-waga.github.io/amane-mikuji/michishirube/"><meta property="og:image" content="https://j-waga.github.io/amane-mikuji/michishirube/ogp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="窓辺でほほえむ天音（AI）。天音の道しるべ"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#170f33">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{--bg:#1a122c;--panel:#271c3f;--ink:#f5f1fb;--sub:#c6bbda;--line:#4d3d6d;--fuji:#ddd0fa;--kin:#f4d06f;--ki:#e9cf9d;--sumi:#2c1a12;--shu:#c8402f;--min:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.85 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;line-break:strict}
+h1,h2,h3{font-family:var(--min);font-weight:700;word-break:auto-phrase;margin:0}h2{font-size:27px;line-height:1.5;text-wrap:balance}h2:focus{outline:none}#v>h2{margin-bottom:14px}td:first-child{white-space:nowrap}
+p{margin:0 0 14px}.small{font-size:14px;line-height:1.75;color:var(--sub)}a{color:var(--fuji);text-underline-offset:3px}
+button,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:48px;padding:8px 22px;border-radius:24px;border:1px solid var(--fuji);background:none;color:var(--fuji);font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button.omo{display:block;width:100%;min-height:64px;border:0;border-radius:32px;background:var(--shu);color:#fff;font:700 22px/1.3 var(--min);letter-spacing:.06em;box-shadow:inset 0 0 0 4px var(--shu),inset 0 0 0 5px #ffd9b8}
+button.link{display:block;margin:10px auto 0;border:0;padding:8px;border-radius:4px;font-weight:400;font-size:15px;text-decoration:underline}
+main{max-width:640px;margin:0 auto;padding:28px 18px 40px}
+/* 最初の画面 */
+.scene{position:relative;overflow:hidden;background:linear-gradient(#170f33,#41265f)}.sora{position:absolute;inset:0;width:100%;height:calc(100% + 2px)}
+.in{position:relative;max-width:900px;margin:0 auto;padding:28px 18px 84px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px 18px;align-items:center}
+.e{position:relative;margin:0}.mado{aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px #f7edd2,0 0 0 10px #f7edd22e,0 0 56px 12px #f7e3b33d}.mado img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
+figcaption{position:absolute;left:0;bottom:2px;background:#170f33;color:#fff;font-size:13px;line-height:1.5;padding:2px 12px;border-radius:12px}
+h1{writing-mode:vertical-rl;font-size:clamp(33px,9.4vw,56px);line-height:1.25;font-weight:800;letter-spacing:.06em;white-space:nowrap;color:#fff}
+.t{grid-column:1/-1}.t p{margin:0;font:700 clamp(20px,5.4vw,25px)/1.65 var(--min);color:#fdf3d8;white-space:pre-line;word-break:auto-phrase}
+@media(min-width:700px){.in{grid-template-columns:300px auto minmax(0,1fr);gap:0 34px;padding:44px 24px 96px}.t{grid-column:3;grid-row:1}}
+/* 占いの途中：天音の顔と吹き出し */
+.kao{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;margin:0 0 22px}.kao img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #f7edd2}
+.kao small{display:block;font-size:13px;line-height:1.5;color:var(--sub)}.kao p{margin:0;font-size:17px;line-height:1.75}
+.ten{display:flex;justify-content:center;gap:12px;margin:0 0 26px;padding:0;list-style:none}.ten i{display:block;width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #f7edd2}.ten .sumi{background:#f7edd2}
+.toi{text-align:center;margin:0 0 24px;min-height:2.9em;display:grid;place-items:center}
+/* 答えは2枚の木の札 */
+.fuda{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:380px;margin:0 auto}
+.fuda button{height:296px;border:0;border-radius:6px 6px 3px 3px;padding:34px 10px 18px;background:linear-gradient(95deg,#f0dab0,#e3c48c 60%,#d9b67a);color:var(--sumi);display:grid;place-items:center;position:relative;transition:transform .2s;box-shadow:0 10px 24px #0007}
+.fuda button::before{content:"";position:absolute;top:13px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:var(--bg)}
+.fuda span{writing-mode:vertical-rl;font:700 23px/1.55 var(--min);letter-spacing:.05em;max-height:240px;word-break:auto-phrase;text-align:start}
+.fuda button:hover{transform:translateY(-4px)}.fuda .era{background:var(--shu);color:#fff;transform:translateY(-8px)}.fuda .usu{opacity:.35}
+.yoko{display:grid;gap:12px}.yoko button{border:0;border-radius:6px;padding:16px 18px;background:linear-gradient(95deg,#f0dab0,#e3c48c);color:var(--sumi);font:700 19px/1.5 var(--min);text-align:left;word-break:auto-phrase;text-wrap:pretty}.yoko small{display:block;font:400 14px/1.5 "Zen Kaku Gothic New",sans-serif}
+/* 読みの紙 */
+.kami{background:#fbf6e9;color:#2c1d3a;border-radius:4px;padding:30px 24px 26px;margin:0 0 26px;box-shadow:inset 0 0 0 7px #fbf6e9,inset 0 0 0 8px var(--d,#6b4a9c)}.kami h2{color:var(--d,#4b2d7c);font-size:24px;margin-bottom:14px}.kami p{font:700 18px/1.95 var(--min);margin:0 0 16px}.kami p:last-child{margin:0}
+.kami .kasane{font:400 15px/1.8 "Zen Kaku Gothic New",sans-serif;border-top:1px solid #6b4a9c;padding-top:14px}
+.san{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 0}.san button{padding:8px 4px}.san.ni{grid-template-columns:1fr 1fr}
+.konshu{background:var(--d,#4b2d7c);border-radius:4px;padding:26px 22px;margin:0 0 20px}.konshu h2{font-size:18px;color:var(--kin);margin-bottom:8px}.konshu p{font:700 22px/1.75 var(--min);margin:0}.konshu .small{font:400 14px/1.75 "Zen Kaku Gothic New",sans-serif;margin-top:10px;color:#e9e0f7}.konshu .muku{font-size:16px;color:#fff}
+.box{background:var(--panel);border-radius:16px;padding:22px 20px;margin:0 0 22px}.box h3{font-size:19px;line-height:1.6;margin:0 0 8px}.box p:last-child{margin:0}
+details.box summary{font-weight:700;cursor:pointer;color:var(--fuji);min-height:32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.two label{font-size:15px;font-weight:700}.two label:last-child{grid-column:1/-1}.two input{display:block;width:100%;height:50px;margin-top:4px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);font-weight:400;appearance:none}
+.ato{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}th{color:var(--sub);font-size:13px}
+.tel{display:block;font-size:24px;font-weight:700;color:#ffa08c}
+footer{font-size:14px;line-height:1.75;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:18px}
+/* 卦 */
+.zu{display:grid;gap:7px;width:104px;margin:10px auto}.zu i{height:10px;border-radius:2px;background:currentColor}.zu .yin{background:linear-gradient(90deg,currentColor 43%,transparent 43% 57%,currentColor 57%)}.zu .ka{color:#c63d2f}
+.kena{text-align:center;line-height:1.5}.kena b{display:block;text-wrap:balance}.kena small{font-size:13px;opacity:.85}
+.tate{text-align:center;margin:20px 0}.tate .zu{width:150px;gap:10px;color:#ecd6a0}.tate .zu i{height:14px}.tate .kena b{font-size:22px}
+.futa{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 18px;text-align:center}.kami h3{font-size:17px;margin:20px 0 4px;color:var(--d,#4b2a83)}
+.kami .kuji{font:400 14px/1.7 "Zen Kaku Gothic New",sans-serif;margin:0 0 10px}.rokumon{margin:0 0 8px;font-size:15px}.rokumon ol{margin:8px 0 0;padding-left:1.6em}.rokumon li{margin-bottom:8px;line-height:1.7}
+.tsumi{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 auto 20px;color:#ecd6a0}.tsumi p{margin:0;word-break:auto-phrase;text-wrap:balance;font:700 17px/1.5 var(--min);color:var(--ink)}.tsumi .zu{width:96px;gap:6px;margin:0}.tsumi .zu i{height:7px}.zu .kara{background:none;box-shadow:inset 0 0 0 1px currentColor;opacity:.28}.tsumi .shin{color:#ff7a66;animation:tsumu .5s ease-out}@keyframes tsumu{from{transform:translateY(-26px);opacity:0}}@media(prefers-reduced-motion:reduce){.tsumi .shin{animation:none}}
+th{white-space:nowrap}
+/* 題材の色（公開中の迷いみくじと同じ） */
+[data-g="恋"]{--c:#ff9db5;--d:#6a2042}[data-g="仕事"]{--c:#9cc8ff;--d:#1b4272}[data-g="自分"]{--c:#d3bbff;--d:#4b2d7c}
+.dai{display:grid;gap:12px;margin:0 0 26px}.dai button{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 14px;align-items:center;text-align:left;border:0;border-radius:16px;padding:14px 16px;background:var(--d);color:#fff;font-weight:400}.dai svg{grid-row:1/3;width:52px;height:52px;padding:11px;border-radius:50%;background:var(--c);fill:none;stroke:var(--d);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.dai b{font:700 21px/1.4 var(--min);word-break:keep-all;overflow-wrap:anywhere}.dai small{font-size:15px;line-height:1.5}
+.yoko .mado_{background:none;border:1px solid var(--fuji);color:var(--fuji);font:700 16px/1.6 "Zen Kaku Gothic New",sans-serif;border-radius:6px}
+/* あなたの今日・今週・来週・今月・今年 */
+.kiri{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:4px;border-radius:26px;background:#3a2b57;margin-top:14px}.kiri button{min-height:44px;border:0;padding:4px 0;color:var(--ink);font-size:15px;white-space:nowrap}.kiri [aria-pressed=true]{background:var(--fuji);color:#1f1535}
+.okuri{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:12px 0 6px;text-align:center;font-size:16px;line-height:1.4}.okuri button{min-width:46px;min-height:46px;padding:0;border:1px solid var(--line);border-radius:50%;font-size:20px}
+.bio{display:block;width:100%;height:auto;touch-action:pan-y;cursor:ew-resize}.unsei input[type=range]{display:block;width:calc(80% + 22px);margin:0 0 6px calc(2.67% - 11px);height:44px;accent-color:var(--fuji);padding:0}
+.yomi{border-radius:14px;background:#3a2b57;padding:16px;margin:0 0 14px;line-height:1.75}.yomi b{display:block;font:700 18px/1.6 var(--min)}.yomi dl{display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin:4px 0}.yomi dt{font-weight:700;color:var(--c)}.yomi dd{margin:0}.yomi p{margin:4px 0 0}.bio text{font:700 13px "Zen Kaku Gothic New",sans-serif}.b0{--c:#9cc8ff}.b1{--c:#ff9db5}.b2{--c:#f4d06f}.bio path{fill:none;stroke:var(--c);stroke-width:2.5}.bio .t{fill:var(--c)}.bio line{stroke:var(--line)}.bio .d{fill:var(--sub);font-weight:400}
+.un{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:96px;margin:14px 0 10px;padding:0;list-style:none;font-size:13px;text-align:center;line-height:1.5}.un i{display:block;border-radius:5px 5px 0 0;background:#5c4886}.un .top i{background:#f4d06f}.un .now i{background:var(--fuji)}
+.nen{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:14px 0;padding:0;list-style:none;text-align:center}.nen li{padding:10px 2px;border-radius:10px;background:#3a2b57;line-height:1.5;font-size:13px}.nen strong{display:block;font:700 16px/1.5 var(--min);white-space:nowrap}.nen .now{background:#f4d06f;color:#2a1a4c}
+.mei{margin:0 0 16px;font-size:16px;display:grid;grid-template-columns:auto 1fr}.mei dt,.mei dd{padding:9px 0;border-bottom:1px solid var(--line);margin:0}.mei dt{font:700 17px/1.8 var(--min);color:#f4d06f;padding-right:20px}
+.unsei h2{font-size:23px;word-break:auto-phrase}.unsei>p{margin:0 0 12px}.unsei>.ori{border-top:1px solid var(--line)}.ori summary{min-height:48px;display:flex;align-items:center;color:var(--fuji);font-weight:700;cursor:pointer}.kinhi{list-style:none;padding:0;margin:0 0 14px;font-size:15px}.kinhi li{padding:7px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:8.5em 1fr;line-height:1.5}
+.moto{padding:20px 18px}.moto h2{font-size:23px;margin-bottom:6px}.moto dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);font-size:16px;line-height:1.6}.moto dt,.moto dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}.moto dt{padding-right:16px;color:var(--kin);font:700 16px/1.7 var(--min)}.moto dd b{display:block;font:700 18px/1.5 var(--min)}.moto dt:last-of-type,.moto dd:last-of-type{border-bottom:0}.moto .ori{border-top:1px solid var(--line)}form .omo{margin-top:4px}
+.ketsu .joukyou{font:400 14px/1.6 "Zen Kaku Gothic New",sans-serif;margin:0 0 10px}.ketsu h2{font-size:20px;margin:0 0 6px}.ketsu .mayoi{font-size:23px;line-height:1.65;margin:0 0 22px;text-wrap:pretty;word-break:auto-phrase}.ketsu .kotae{font-size:27px;line-height:1.5;color:#fff;background:var(--d,#4b2d7c);padding:16px 18px;border-radius:4px;margin:0 0 18px;text-wrap:balance;word-break:auto-phrase}.ketsu .kime{border-left:4px solid var(--shu);padding-left:14px}.ketsu .soe{font:400 15px/1.7 "Zen Kaku Gothic New",sans-serif}
+.abunai{margin:-10px 0 22px;text-align:center}.naze{font-size:24px;margin:34px 0 16px}.moto h3{font-size:21px}.tsuna{margin:12px 0 14px;font-size:16px;line-height:1.8}.konshu button{margin-top:16px;width:100%;color:#fff;border-color:#e9e0f7}.kami details b{font-size:14px}
+
+.deru{animation:deru .5s ease-out}@keyframes deru{from{opacity:0;transform:translateY(10px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:350px){.fuda span{font-size:21px}}
+.kaku{background:var(--panel);border-radius:16px;padding:20px;margin:26px 0 0;display:grid;gap:12px}.kaku label{font-weight:700;line-height:1.6}.kaku input{width:100%;height:52px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.kaku p{margin:0}footer details{margin-top:12px}footer summary{min-height:44px;display:flex;align-items:center;color:var(--fuji);font-weight:700;cursor:pointer}footer ul{padding-left:1.3em;margin:0}footer li{margin:0 0 6px}
+.motto{margin:34px 0 10px;padding:20px;border:1px solid var(--line);border-radius:16px;text-align:center}.motto h3{margin:0 0 12px;font-size:19px}.motto p{margin:0}footer p{margin:12px 0}
+</style></head><body><header class="scene" id="scene"><svg class="sora" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#fff"><circle cx="98" cy="37" r="1" fill-opacity="0.6"/><circle cx="1193" cy="29" r="1" fill-opacity="0.35"/><circle cx="176" cy="222" r="2" fill-opacity="0.35"/><circle cx="492" cy="46" r="2" fill-opacity="0.35"/><circle cx="1158" cy="63" r="1" fill-opacity="0.9"/><circle cx="1193" cy="31" r="2" fill-opacity="0.35"/><circle cx="452" cy="23" r="1" fill-opacity="0.6"/><circle cx="858" cy="73" r="1" fill-opacity="0.9"/><circle cx="370" cy="52" r="1" fill-opacity="0.6"/><circle cx="199" cy="280" r="1" fill-opacity="0.9"/><circle cx="122" cy="316" r="1" fill-opacity="0.6"/><circle cx="1088" cy="218" r="1.4" fill-opacity="0.6"/><circle cx="1199" cy="232" r="1.4" fill-opacity="0.6"/><circle cx="368" cy="357" r="1" fill-opacity="0.35"/><circle cx="1176" cy="153" r="2" fill-opacity="0.6"/><circle cx="149" cy="60" r="2" fill-opacity="0.35"/><circle cx="80" cy="342" r="1" fill-opacity="0.9"/><circle cx="1173" cy="404" r="1.4" fill-opacity="0.6"/><circle cx="1017" cy="296" r="2" fill-opacity="0.35"/><circle cx="191" cy="138" r="2" fill-opacity="0.9"/><circle cx="133" cy="31" r="1.4" fill-opacity="0.9"/><circle cx="1183" cy="348" r="2" fill-opacity="0.6"/><circle cx="344" cy="312" r="1" fill-opacity="0.6"/><circle cx="120" cy="111" r="1.4" fill-opacity="0.35"/><circle cx="165" cy="85" r="2" fill-opacity="0.6"/><circle cx="1125" cy="142" r="1" fill-opacity="0.6"/><circle cx="1126" cy="142" r="2" fill-opacity="0.6"/><circle cx="309" cy="42" r="1" fill-opacity="0.35"/><circle cx="477" cy="6" r="2" fill-opacity="0.9"/><circle cx="373" cy="134" r="1.4" fill-opacity="0.35"/><circle cx="298" cy="214" r="1.4" fill-opacity="0.9"/><circle cx="1159" cy="163" r="1" fill-opacity="0.9"/><circle cx="1055" cy="316" r="1" fill-opacity="0.6"/><circle cx="1145" cy="200" r="2" fill-opacity="0.6"/><circle cx="820" cy="31" r="1" fill-opacity="0.35"/><circle cx="332" cy="56" r="1.4" fill-opacity="0.9"/><circle cx="107" cy="52" r="1" fill-opacity="0.9"/><circle cx="309" cy="274" r="1" fill-opacity="0.6"/><circle cx="52" cy="36" r="1" fill-opacity="0.9"/><circle cx="251" cy="59" r="2" fill-opacity="0.6"/><circle cx="295" cy="52" r="1.4" fill-opacity="0.9"/><circle cx="330" cy="264" r="1" fill-opacity="0.35"/><circle cx="1081" cy="185" r="1" fill-opacity="0.9"/><circle cx="1112" cy="13" r="1.4" fill-opacity="0.9"/><circle cx="186" cy="356" r="1.4" fill-opacity="0.9"/><circle cx="1109" cy="398" r="1.4" fill-opacity="0.9"/><circle cx="464" cy="102" r="2" fill-opacity="0.6"/><circle cx="59" cy="14" r="1.4" fill-opacity="0.6"/><circle cx="530" cy="99" r="1.4" fill-opacity="0.6"/><circle cx="164" cy="112" r="1" fill-opacity="0.35"/><circle cx="962" cy="100" r="1.4" fill-opacity="0.35"/><circle cx="3" cy="245" r="1.4" fill-opacity="0.9"/><circle cx="173" cy="427" r="1" fill-opacity="0.6"/><circle cx="365" cy="222" r="1.4" fill-opacity="0.35"/><circle cx="173" cy="371" r="1" fill-opacity="0.35"/><circle cx="260" cy="14" r="1" fill-opacity="0.9"/><circle cx="299" cy="313" r="2" fill-opacity="0.9"/><circle cx="1123" cy="280" r="1" fill-opacity="0.35"/><circle cx="29" cy="409" r="1" fill-opacity="0.9"/><circle cx="285" cy="222" r="1" fill-opacity="0.35"/><circle cx="57" cy="128" r="1" fill-opacity="0.6"/><circle cx="1026" cy="123" r="1.4" fill-opacity="0.6"/><circle cx="1114" cy="214" r="1" fill-opacity="0.35"/><circle cx="1194" cy="417" r="2" fill-opacity="0.9"/><circle cx="267" cy="272" r="1" fill-opacity="0.9"/><circle cx="1045" cy="9" r="2" fill-opacity="0.35"/><circle cx="8" cy="397" r="1" fill-opacity="0.35"/><circle cx="289" cy="242" r="1" fill-opacity="0.9"/><circle cx="126" cy="166" r="2" fill-opacity="0.35"/><circle cx="1147" cy="29" r="1" fill-opacity="0.35"/><circle cx="200" cy="259" r="2" fill-opacity="0.9"/><circle cx="57" cy="389" r="1" fill-opacity="0.6"/><circle cx="1035" cy="310" r="1" fill-opacity="0.9"/><circle cx="1040" cy="273" r="2" fill-opacity="0.9"/><circle cx="1071" cy="132" r="1" fill-opacity="0.6"/><circle cx="280" cy="213" r="1" fill-opacity="0.6"/><circle cx="148" cy="343" r="1" fill-opacity="0.6"/><circle cx="149" cy="108" r="1.4" fill-opacity="0.35"/><circle cx="316" cy="366" r="1.4" fill-opacity="0.35"/><circle cx="518" cy="70" r="2" fill-opacity="0.35"/><circle cx="192" cy="203" r="2" fill-opacity="0.35"/><circle cx="458" cy="82" r="2" fill-opacity="0.9"/><circle cx="862" cy="100" r="1.4" fill-opacity="0.6"/><circle cx="188" cy="369" r="1.4" fill-opacity="0.35"/><circle cx="37" cy="196" r="1.4" fill-opacity="0.9"/><circle cx="131" cy="57" r="1" fill-opacity="0.35"/><circle cx="172" cy="135" r="1.4" fill-opacity="0.35"/><circle cx="371" cy="138" r="1" fill-opacity="0.6"/><circle cx="305" cy="274" r="2" fill-opacity="0.9"/><circle cx="375" cy="217" r="1" fill-opacity="0.6"/><circle cx="34" cy="324" r="1" fill-opacity="0.6"/><circle cx="171" cy="311" r="1" fill-opacity="0.35"/><circle cx="541" cy="62" r="2" fill-opacity="0.35"/><circle cx="264" cy="22" r="1" fill-opacity="0.35"/><circle cx="330" cy="134" r="1" fill-opacity="0.35"/><circle cx="364" cy="138" r="1.4" fill-opacity="0.35"/><circle cx="512" cy="18" r="1" fill-opacity="0.35"/><circle cx="1035" cy="282" r="1" fill-opacity="0.9"/><circle cx="972" cy="125" r="2" fill-opacity="0.35"/><circle cx="1013" cy="279" r="2" fill-opacity="0.9"/><circle cx="440" cy="117" r="1.4" fill-opacity="0.35"/><circle cx="286" cy="207" r="1.4" fill-opacity="0.35"/><circle cx="265" cy="7" r="1" fill-opacity="0.9"/><circle cx="334" cy="28" r="1" fill-opacity="0.9"/><circle cx="940" cy="94" r="1" fill-opacity="0.6"/><circle cx="913" cy="1" r="1.4" fill-opacity="0.6"/><circle cx="70" cy="158" r="1" fill-opacity="0.6"/><circle cx="374" cy="0" r="1.4" fill-opacity="0.6"/><circle cx="171" cy="243" r="1.4" fill-opacity="0.9"/><circle cx="411" cy="127" r="1" fill-opacity="0.35"/></g>
+<g stroke="#fff" stroke-opacity=".32" fill="none"><path d="M90 150L170 92L262 128L330 70M262 128L286 226L196 262"/><path d="M880 96L956 150L1050 122L1112 190M956 150L930 236"/></g><g fill="#fdf3d8"><circle cx="90" cy="150" r="3"/><circle cx="170" cy="92" r="4"/><circle cx="262" cy="128" r="3.4"/><circle cx="330" cy="70" r="3"/><circle cx="286" cy="226" r="3"/><circle cx="196" cy="262" r="2.6"/><circle cx="880" cy="96" r="3"/><circle cx="956" cy="150" r="4"/><circle cx="1050" cy="122" r="3"/><circle cx="1112" cy="190" r="3.4"/><circle cx="930" cy="236" r="2.6"/></g>
+<path d="M0 530C70 520 110 470 180 462C260 454 300 520 390 528C470 534 520 478 600 470C690 462 740 526 830 530C910 532 960 468 1040 462C1110 458 1150 500 1200 512V640H0Z" fill="#33204f"/><path d="M0 566C90 560 170 590 270 594C380 598 450 556 560 552C680 548 760 596 880 598C990 600 1080 560 1200 556V640H0Z" fill="#1a122c"/></svg><div class="in"><figure class="e"><div class="mado"><img src="amane.jpg" width="756" height="846" alt="天音。生成りのニットを着て、窓辺でカップを持ち、こちらを見てほほえんでいる"></div><figcaption>天音（AI）</figcaption></figure><h1>天音の道しるべ</h1><div class="t"><p>続けるか、変えるか。
+迷っているあなたへ。</p></div></div></header>
+<main><div id="v" aria-live="polite"></div>
+<footer>天音はAIの占い師です。文章はあらかじめ用意したものです。公開されている悩み相談や助言の記事を読み、よくある状況と答え方を型にまとめて、あなたの答えに近いものをお返ししています。あなたの答えを陽と陰として下から積み、「いまのあなた」の卦にします。そのうち1本を画面の中のくじで選んで変えたものが、「向かう先」の卦です。答えの向きと合わない卦と、前に出た卦は、できるだけ除きます。どちらも、易をもとにした、このページ独自のやり方です。占いなので、考える手がかりとしてお使いください。決めるのは、あなたです。「続けたほうが良い」「別れたほうが良い」などと言うのは、答えの向きがそろった時だけです。続ければうまくいくか、もうかるかは言い切りません。病気・法律のこと、投資や借り入れをするかどうかは占いません。お名前と生年月日の占いは、画面の中で計算しています。バイオリズムは、体23日・気持ち28日・考え33日の周期で見る占いで、科学で確かめられたものではありません。<p>見に来た人の数、結果まで見た回数、「天音ともっと話したい」が押された回数を数えるために、Googleアナリティクス（Cookieを使います）を入れています。お名前・生年月日・選んだ迷い・答えは送りません。（<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleでの情報の扱い</a>）</p><details><summary>答えの型と、読んだ記事</summary><p>卦の計算は、六十四卦の昔からの並びに合わせています。卦の言葉は、易経の「大象伝」の教えをもとに、天音の言葉で書きました。<a href="https://sacred-texts.com/ich/icap2-1.htm" target="_blank" rel="noopener">大象伝の英訳（J. Legge、1882年）</a>／<a href="https://sacred-texts.com/book/the-i-ching/appendix-v-treatise-of-remarks-on-the-trigrams" target="_blank" rel="noopener">八つの形の性質（説卦伝・同じ訳）</a></p><p>離れる時の安全の案内：<a href="https://www.gender.go.jp/policy/no_violence/e-vaw/law/pdf/kihon_houshin.pdf" target="_blank" rel="noopener">国の基本的な方針（避難や離婚の後も、追及や暴力が続くことがある）</a>／<a href="https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship" target="_blank" rel="noopener">アメリカ保健福祉省（離れた後に暴力が強まることが多い・英語）</a>。2026年12月30日に確認</p><p id="kazu"></p><p>漢字の画数：<a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project" target="_blank" rel="noopener">KANJIDIC</a>（EDRDG、CC BY-SA）</p><ul id="deten"></ul></details></footer></main>
+<iframe id="kakari" src="kazoeru.html" title="来た人の数を数える係" hidden></iframe>
+<script src="kaku.js"></script><script src="meishiki.js"></script><script src="kotoba.js"></script><script src="kata.js"></script><script src="uranai.js"></script><script src="dai-koi.js"></script><script src="dai-shigoto.js"></script><script src="kin.js"></script><script src="unsei.js"></script><script src="moto.js"></script><script src="ke.js"></script><script src="kotae.js"></script><script src="shikumi.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),V=$("v"),S=SHIKUMI,KEY="amane_michishirube";
+let E=EKISHA; // いまの題材の文。go() で切りかわる
+const EMOJI={恋:"M12 20C5 15 3 11.5 3 8.4A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 9 1.4C21 11.5 19 15 12 20Z",仕事:"M2 20L9 7l4 7 2.5-4L22 20ZM9 7V3l4 1.5L9 6",自分:"M19.5 14.5A8.5 8.5 0 1 1 10 3.5a7 7 0 0 0 9.5 11ZM17 3v4M15 5h4"};
+const R=(d=s.dai)=>kioku.rec.filter(r=>(r.dai||"tsuzuke")===d); // その題材の記録だけ
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p))a in e?e[a]=v:e.setAttribute(a,v);e.append(...k.flat().filter(x=>x!=null));return e};
+const btn=(t,f,c)=>el("button",{type:"button",textContent:t,onclick:f,className:c||""}),P=(t,c)=>el("p",{textContent:t,className:c||""}),H=t=>el("h2",{id:"midashi",tabIndex:-1,textContent:t});
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// 記録：この端末の中だけ。名前と生年月日は残さない
+let kioku={rec:[]},nokoru=true;
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.rec))kioku=x}catch(e){nokoru=false}
+const hozon=()=>{try{localStorage.setItem(KEY,JSON.stringify(kioku))}catch(e){nokoru=false}};
+const kesu=()=>{kioku={rec:[]};try{localStorage.removeItem(KEY)}catch(e){nokoru=false}};
+const ima=()=>Date.now(),hi=t=>{const d=new Date(t);return`${d.getMonth()+1}月${d.getDate()}日`};
+let s={v:"home",dai:"tsuzuke",i:0,a:{},deki:"",uke:"",mou:"",kata:"",moji:"",zen:false,mitsu:null,soto:"",yi:0,sei:"",na:"",umare:"",yaru:"",sumi:false};
+// 出した文の印：残した記録の分と、この画面を開いている間の分（残さなかった占いも、閉じるまでは避ける）
+let koko=[];const mitaAll=()=>new Set([...kioku.rec.flatMap(r=>r.d||[]),...koko]),oboeru=(...l)=>l.flat().forEach(x=>koko.push(S.shirushi(x)));
+const zu=(l,h)=>el("div",{className:"zu",role:"img",ariaLabel:"下から "+l.map(x=>x?"陽":"陰").join("・")},[5,4,3,2,1,0].map(i=>el("i",{className:(l[i]?"":"yin")+(i===h?" ka":"")}))),tsumu=(l,n,shin)=>el("div",{className:"zu",role:"img",ariaLabel:n?"下から "+l.slice(0,n).map(x=>x?"陽":"陰").join("・"):"まだ線はありません"},[5,4,3,2,1,0].map(i=>el("i",{className:i>=n?"kara":(l[i]?"":"yin")+(shin&&i===n-1?" shin":"")}))),kena=k=>el("div",{className:"kena"},el("b",{textContent:k.a}),el("small",{textContent:`${k.na}（${k.yo}）`}));
+// 積み上がる卦：答えた n 本まで
+const tsumi=(n,shin,t)=>el("div",{className:"tsumi"},tsumu(S.sen(R(),s.a),n,shin),el("p",{textContent:t}));
+const jun=()=>S.junban(R(),s.a),yobi=()=>s.na?s.na+"さん、":"";
+const kao=t=>el("div",{className:"kao deru"},el("img",{src:"kao.jpg",alt:"",width:64,height:64}),el("div",{},el("small",{textContent:"天音（AI）"}),P(t)));
+const okB=()=>MOTO.okB(s.umare),motoM=()=>MOTO.moto({sei:s.sei,na:s.na,umare:s.umare,now:new Date(ima())});
+// 姓・名・生年月日の三つがそろうと始まる。足りない所へ戻す
+const ireta=m=>{const x=!s.sei?["sei","姓を入れてください。"]:!s.na?["na","名を入れてください。"]:!s.umare?["umare","生年月日を入れてください。"]:!okB()?["umare","生年月日を、もう一度確かめてください。"]:null;m.textContent=x?x[1]:"";if(x)$(x[0]).focus();return!x};
+// 六つの答えと、もともとのあなたのつながり（1文）
+const tsunagu=()=>{const x=MOTO.tsunagi(motoM(),s.yo.na,["honne","ware"].includes(s.yo.k),kioku.rec.length,mitaAll(),S.shirushi);if(x)oboeru([x.shirusu]);return x?x.bun:""};
+const nyu=(id,n,type)=>el("label",{},n,el("input",{id,type,autocomplete:"off",value:s[id],...(type==="date"?{min:"1920-01-01"}:{maxLength:8}),oninput:e=>{s[id]=e.target.value.replace(/[\s　]/g,"")}}));
+// 数える係（kazoeru.html）へ、出来事の名前だけを渡す。名前・生年月日・題材・答えは渡さない
+const kazu=m=>{try{$("kakari").contentWindow.postMessage(m,location.origin)}catch(e){}};
+// もっと話したい人の数を知るためのボタン。1回の占いで1度だけ数える
+const motto=()=>{const b=el("section",{className:"motto"}),kaku=()=>b.replaceChildren(el("h3",{textContent:"もっと話したい方へ"}),s.oshita?el("p",{role:"status",textContent:"ありがとうございます。天音と言葉を交わせる場所は、いま準備中です。まだ、お使いいただけません。"}):btn("天音ともっと話したい",()=>{s.oshita=true;kazu("motto");kaku()}));kaku();return b};
+const G={
+home(){const r=kioku.rec,n=r.length,m=el("p",{role:"alert",style:"margin:0 0 10px;color:var(--kin);font-weight:700"});
+  return[n?kao(`おかえりなさい。前にいらしたのは、${hi(r[n-1].t)}でしたね。`):P("はじめに、もともとのあなたを見ます。そのあと、6つの質問に答えると、いまのあなたと、向かう先が見えてきます。"),
+    el("form",{className:"box",onsubmit:e=>{e.preventDefault();if(ireta(m))go("moto")}},H("お名前と生年月日"),el("div",{className:"two"},nyu("sei","姓","text"),nyu("na","名","text"),nyu("umare","生年月日","date")),el("p",{style:"margin:10px 0 2px",textContent:"どこにも送りません。残しません。"}),el("p",{className:"small",style:"margin:0 0 12px",textContent:"本名でなくても、ひらがなでも占えます。"}),m,el("button",{className:"omo",textContent:"占いをはじめる"})),
+    n?btn("残した記録を消す",()=>go("kesu"),"link"):null,tsurai()]},
+dai(){
+  const hajimeru=dai=>go("toi",{dai,i:0,a:{},deki:"",uke:"",mou:"",yi:0,yaru:"",sumi:false,yl:null,yo:null,hon:-1,kazoeta:false,oshita:false});
+  const f=el("div",{className:"dai"},["koi","shigoto","tsuzuke"].map(id=>{const d=S.DAI[id],k=R(id).length,b=el("button",{type:"button",onclick:()=>hajimeru(id)});b.dataset.g=d.g;b.dataset.dai=id;b.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${EMOJI[d.g]}"/></svg>`;b.append(el("b",{textContent:d.futatsu}),el("small",{textContent:d.na+(k?`・${k+1}回目`:"")}));return b}));
+  return[H("どちらで迷っていますか？"),f,tsurai()]},
+moto(){const m=motoM();return[MOTO.fuda(m,H(yobi()+"もともとのあなた"),false),kao("この力を持ったあなたが、いま何に迷っているのかを見ていきます。"),btn("次へ",()=>go("dai"),"omo")]},
+toi(){const j=jun(),id=j[s.i],mae=id==="mae",q=mae?null:S.mon(id),ban=j.slice(0,s.i).filter(x=>x!=="mae").length;
+  const uke=s.uke||(mae?"また来てくださったのですね。まず、前の続きから。":ban===0?"先に浮かんだほうを、選んでください。":""),r=[mae?null:tsumi(ban,!!s.shin,`${ban+1}本目`),uke?kao(uke):null];
+  if(!mae&&ban===0)r.push(P("左の札は陽（つながった線）、右の札は陰（切れた線）になります。","small"));
+  if(mae)r.push(el("div",{className:"box"},el("h3",{textContent:"前の「今週やること」"}),P(R()[R().length-1].yaru)));
+  r.push(el("div",{className:"toi"},H(mae?"どうでしたか？":S.tou(id,s.a))));
+  // 次へ：選んだほうへの受け答えを、次の画面で返す
+  const tsugi=p=>s.i+1<j.length?go("toi",{i:s.i+1,...p}):go("chikai",{a:S.nokosu(R(),s.a),kata:"",moji:"",zen:false,mitsu:null,...p,hon:S.kuji(R(),s.a,mitaAll())});
+  const f=el("div",{className:"fuda"});
+  for(const k of["a","b"]){const b=el("button",{type:"button"},el("span",{textContent:mae?(k==="a"?"できた":"できなかった"):q[k]}));b.dataset.k=k;
+    b.onclick=()=>{if(mae){s.deki=k==="a"?"dekita":"mada";tsugi({shin:false,uke:k==="a"?"できたのですね。では、今日の質問です。":"教えてくださって、ありがとうございます。では、今日の質問です。"})}else{s.a={...s.a,[id]:k};tsugi({shin:true,uke:q["u"+k]})}};f.append(b)}
+  r.push(f);if(s.i)r.push(btn("一つ前に戻る",()=>go("toi",{i:s.i-1,uke:"",shin:false}),"link"));return r},
+chikai(){const j=S.chikai(R(),s.a),hyo=s.mitsu&&s.mitsu.length?s.mitsu:s.zen?j:j.slice(0,5);
+  const f=el("form",{className:"kaku",onsubmit:e=>{e.preventDefault();sagasu()}},el("label",{htmlFor:"moji",textContent:"ぴったりのものがなければ、一行だけ書いてください"}),el("input",{id:"moji",type:"text",maxLength:80,autocomplete:"off",value:s.moji,placeholder:{koi:"例：連絡が減ってさびしい",shigoto:"例：上司と合わなくてつらい"}[s.dai]||"例：がんばっても誰も見てくれない",oninput:e=>s.moji=e.target.value}),btn("近いものを探す",sagasu),el("p",{className:"small",id:"mise",role:"status",textContent:s.mitsu&&!s.mitsu.length?"ぴったりの言葉を、まだ用意できていませんでした。短く書き直すか、上から近いものを選んでください。":"書いた言葉は、このスマホの中で近いものを探すためだけに使います。送らず、残しません。"}));
+  const modori=s.mitsu&&s.mitsu.length||s.zen;
+  return[s.uke?tsumi(6,true,"六本そろいました"):null,kao(s.mitsu&&s.mitsu.length?"書いてくださって、ありがとうございます。近いのは、このあたりです。":s.uke?s.uke+"次に、いまの状況を選んでください。":"次に、いまの状況を選んでください。"),el("div",{className:"toi"},H("いま、いちばん近いのは？")),
+    el("div",{className:"yoko"},hyo.map(id=>btn(S.kata(id).na,()=>{const m=mitaAll();s.kata=id;s.yo=S.yomi(R(),s.a,s.deki,id,s.hon,m);oboeru(s.yo.de);s.yo.moto=tsunagu();s.yl=[...S.yaru(R(),s.a,"",id,m),E.OYASUMI];if(!s.kazoeta){s.kazoeta=true;kazu("kekka")}go("yomi",{yi:0,mou:""})}))),
+    S.DAI[s.dai].mado?el("div",{className:"yoko",style:"margin-top:12px"},btn(S.DAI[s.dai].mado,()=>go("kowai"),"mado_")):null,modori?btn("最初の5つに戻る",()=>go("chikai",{zen:false,mitsu:null}),"link"):btn("ほかの状況も見る",()=>go("chikai",{zen:true,mitsu:null}),"link"),f]},
+sotogawa(){const t={okane:"投資や借り入れ、返済のことは、占いで決めないほうがよい話です。",byoki:"体や心の具合のことは、占いより先に、お医者さんに話してください。",houritsu:"法律のことは、占いではなく、専門の窓口で確かめてください。"}[s.soto];
+  return[H("そのことは、もっと頼れる所があります"),P(t),...(s.soto==="byoki"?[]:[madoguchi()]),P("いまの気持ちのことなら、一緒に見られます。"),btn("状況を選ぶ",()=>go("chikai",{mitsu:null,moji:"",uke:""}),"omo")]},
+yomi(){const y=s.yo,mm=motoM(),koi=s.dai==="koi",k=S.kata(s.kata);
+  return[kao(y.henji||"六つの答えがそろいました。天音の答えを、お伝えします。"),
+    el("article",{className:"kami deru ketsu"},el("p",{className:"joukyou",textContent:"いまの状況："+k.na}),H(yobi()+"つまり、あなたの迷いは"),el("p",{className:"mayoi",textContent:(y.mata?"前と同じ所にあります。":"")+y.mayoi+"です。"}),
+      el("p",{className:"kotae",textContent:y.kotae}),P(y.riyuu),y.osu?P(y.osu):null,y.kime?el("p",{className:"kime",textContent:y.kime}):null,y.soe?el("p",{className:"soe",textContent:y.soe}):null,el("p",{className:"soe",textContent:"最後に決めるのは、あなたです。"})),
+    koi?el("p",{className:"small abunai"},y.m==="n"?"お相手がこわい時は、一人で別れ話をせず、先に相談してください。":"お相手がこわい時は、続けるか別れるかの前に、先に相談してください。",btn("相談できる所を見る",()=>go("kowai"),"link")):null,
+    konshu(),
+    el("h2",{className:"naze",textContent:"なぜ、そう言えるのか"}),
+    mm?MOTO.fuda(mm,el("h3",{textContent:yobi()+"もともとのあなた"}),true,y.moto):null,
+    el("article",{className:"kami"},el("h3",{style:"margin-top:0",textContent:"六つの答えでできた卦"}),
+      el("div",{className:"futa"},el("div",{},el("small",{textContent:"いまのあなた"}),zu(y.x.l),kena(y.x)),el("div",{},el("small",{textContent:"向かう先"}),zu(y.y.l,y.hon),kena(y.y))),
+      P(y.ima),P(y.saki),y.rireki?P(y.rireki):null,
+      el("p",{className:"kuji",textContent:"「向かう先」は、6本のうち1本（赤い線）を、易のくじで選んで変えたものです。答えの向きと合わない卦は、除いて引いています。"}),
+      el("details",{className:"rokumon"},el("summary",{textContent:"六つの答えと、その向きを見る"}),el("ol",{},y.narabi.map(z=>el("li",{},z.q.t,el("br"),`「${z.q[z.v]}」`,el("b",{textContent:z.m?`　「${z.m}」の側`:"　向きは数えない"})))))),
+    unsei(),
+    atari(["当たり",()=>tsugi()],["少しちがう",()=>go("mou",{uke:"教えてくださって、ありがとうございます。もう一つだけ、選んでください。"})],["外れ",()=>go("mou",{uke:"ちがう所を教えてくださって、ありがとうございます。もう一つだけ、選んでください。"})]),motto()]},
+mou(){return[kao(s.uke),el("div",{className:"toi"},H(E.MOU.t)),el("div",{className:"yoko"},E.MOU.k.map(([k,t,c])=>btn2(t,c,()=>{const m=mitaAll(),x=S.atarashi([E.MOU.yo[k],E.MOU2[k]],m)||E.MOU.yo[k];oboeru([x]);go("yomi2",{mou:k,my:x})}))),btn("近い状況を選び直す",()=>go("chikai",{mitsu:null,zen:true,mou:"",uke:""}),"link")]},
+yomi2(){return[kao("では、言い直します。"),kami("もう一度、こう見えました",[s.my]),atari(["今度は当たり",()=>go("yaru",{yi:0,yl:null})],["やはりちがう",()=>go("hazure")])]},
+hazure(){return[H("「ちがう」と分かるのも、大事な答えです"),P("今回の言葉は、合っていなかったのですね。ちがうと言えるのは、自分の気持ちがちゃんと見えているからです。近い状況を選び直すと、別の言葉をお渡しできます。"),btn("近い状況を選び直す",()=>go("chikai",{mitsu:null,zen:true,mou:"",uke:""})),btn("最初の画面へ",()=>go("home"),"omo")]},
+yaru(){if(!s.yl)s.yl=[...S.yaru(R(),s.a,s.mou,s.kata,mitaAll()),E.OYASUMI];return[kao("小さな一つで、大丈夫です。"),konshu(),btn("そうします",tsugi,"omo")]},
+yotei(){return[kao("最後に一つだけ、教えてください。"),el("div",{className:"toi"},H("近いうちに、話し合いや返事など、決まった予定がありますか？")),el("div",{className:"san ni"},btn("ある",()=>go("tsuzuki")),btn("ない",()=>go("owari")))]},
+tsuzuki(){const n=R().length;
+  return[kao(n?"今日の答えも、前の答えの隣に並べておきますか。開きたくなった時に、また一緒に見ましょう。":"自分の気持ちに、ここまで向き合えましたね。今日の答えを残しておくと、次は前の答えと並べて、気持ちの動きを一緒に見られます。開きたくなった時で大丈夫です。"),
+    el("div",{className:"box"},el("h3",{textContent:"今週やること"}),P(s.yaru)),btn("続きを見てもらう",()=>{kioku.rec=[...kioku.rec,{t:ima(),dai:s.dai,a:s.a,kata:s.kata,yaru:s.yaru,kt:[s.yo.x.n,s.yo.y.n,s.yo.hon],d:[...new Set(koko)],...(n?{deki:s.deki}:{})}];hozon();go("nokoshita")},"omo"),
+    el("p",{className:"small",style:"margin:12px 0 0",textContent:"六つの答え、二つの卦、選んだ状況、今週やること、お見せした文の印（同じ文を避けるため）を、このスマホの中だけに残します。こちらからは見えません。いつでも消せます。"}),btn("残さずに終わる",()=>go("owari"),"link")]},
+nokoshita(){return[H("お預かりしました"),P(nokoru?"次に同じスマホで開くと、続きから始まります。":"この画面では記録を残せませんでした。閉じると消えます。"),naraberu(),el("p",{className:"small",textContent:"iPhoneでは、7日間開かないと記録が消えることがあります。その時は、1回目として占えます。"}),motto(),btn("最初の画面へ",()=>go("home"),"link"),btn("残した記録を消す",()=>go("kesu"),"link")]},
+owari(){return[H("今日の占いは、ここまでです"),el("div",{className:"box"},el("h3",{textContent:"今週やること"}),P(s.yaru)),P("今日の答えは、残していません。"),motto(),btn("最初の画面へ",()=>go("home"),"link")]},
+kesu(){return[H("残した記録を消しますか？"),P("これまでの答えと、今週やることが、このスマホから消えます。元には戻せません。"),btn("消す",()=>{kesu();go("home")},"omo"),btn("消さない",()=>go("home"),"link")]},
+kowai(){const t=denwa,k=s.dai==="koi";
+  return[H("占いより先に、話してほしい所があります"),...(k?[P("こわいと感じる、行動を見張られる、怒鳴られる、いやなことを無理にされる。それは、あなたが悪いからではありません。続けるか別れるかを占う前に、まず安全を大事にしてください。男女どちらの方も相談できます。"),P("離れようとした時に、暴力が強くなることがあります。一人で別れ話をしたり、急に家を出たりする前に、まず相談してください。安全な進め方を、いっしょに考えてもらえます。"),t("DV相談＋（プラス）","0120-279-889","電話は24時間・無料"),t("DV相談ナビ","#8008","近くの相談先につながります。受付時間は相談先ごとに違い、通話料がかかります"),t("よりそいホットライン","0120-279-338","24時間・無料（福島県からは 0120-279-226）")]:
+    [P("怒鳴られる、おどされる、給料が払われない、辞めさせてもらえない。それは、あなたの力不足ではありません。とどまるか移るかを占う前に、相談できる所があります。"),t("労働条件相談ほっとライン","0120-811-610","無料。月・火・木・金は17〜22時、土・日は10〜17時（12月29日〜1月3日は休み）"),t("こころの耳（働く人の電話相談）","0120-565-455","平日17〜22時、土・日10〜16時（祝日と12月29日〜1月3日は休み）"),t("よりそいホットライン","0120-279-338","24時間・無料（福島県からは 0120-279-226）"),P("昼間は、各地の労働局にある「総合労働相談コーナー」でも、無料で相談できます（平日のみ。年末年始は休み）。")]),
+    P("いますぐ危ない時は、110番へ。"),btn("状況の画面に戻る",()=>go("chikai",{mitsu:null,moji:"",uke:""}),"link"),btn("最初の画面へ",()=>go("home"),"link")]},
+care(){const t=denwa;
+  return[H("占いより先に、人に話してください"),P("死にたいほどつらい、暴力を受けている、家にいるのがこわい。そういう時のための電話があります。"),t("#いのちSOS","0120-061-338","24時間・無料"),t("よりそいホットライン","0120-279-338","24時間・無料（福島県からは 0120-279-226）"),t("DV相談＋（プラス）","0120-279-889","24時間・無料"),P("借金の返済で苦しい時は、こちらへ。"),madoguchi(),P("いますぐ危ない時は、110番か119番へ。"),btn("最初に戻る",()=>go("home"))]}
+};
+const denwa=(n,b,c)=>el("p",{},n,el("a",{className:"tel",href:"tel:"+b.replace(/-/g,"").replace("#","%23"),textContent:b}),el("span",{className:"small",textContent:c}));
+const madoguchi=()=>denwa("法テラス・サポートダイヤル","0570-078374","平日9〜21時、土曜9〜17時（祝日・年末年始は休み）。通話料がかかります");
+function sagasu(){if(!s.moji.trim()){$("mise").textContent="一行だけ書いてから、押してください。";$("moji").focus();return}
+  const x=S.tomeru(s.moji);if(x==="care")return go("care",{moji:""});if(x==="kowai")return go("kowai",{moji:""});if(x)return go("sotogawa",{soto:x,moji:""});go("chikai",{mitsu:S.sagasu(s.moji),zen:false})}
+const btn2=(t,c,f)=>{const b=btn(t,f);if(c)b.append(el("small",{textContent:c}));return b};
+const tsurai=()=>btn("つらくて、選ぶどころではない時は",()=>go("care"),"link");
+const kami=(h,ps)=>el("article",{className:"kami deru"},H(h),ps.filter(Boolean).map(x=>typeof x==="string"?P(x):x));
+const atari=(...b)=>el("div",{},el("h3",{style:"text-align:center;font-size:19px",textContent:"天音の言葉は、いかがでしたか？"}),el("div",{className:"san"+(b.length===2?" ni":"")},b.map(([t,f])=>btn(t,f))));
+// 今週やること。難しければ、その場で別の一つに替える（最後は「休む週」）
+function konshu(){const b=el("div",{className:"konshu deru"}),kaku=()=>{const o=s.yi===s.yl.length-1;s.yaru=s.yl[s.yi];oboeru([s.yaru]);
+    b.replaceChildren(...[el("h2",{textContent:"今週やること"}),P(s.yaru),/(書いて|写して)ください|書き、|書いて、/.test(s.yaru)?el("p",{className:"small",textContent:"この画面には入力しません。お手元の紙か、スマホのメモを使ってください。"}):null,o?null:mukuP(),el("p",{className:"small",textContent:"できた分だけで、十分です。"}),o?null:btn("難しいので、別の一つに替える",()=>{s.yi++;kaku()})].filter(Boolean))};kaku();return b}
+// 続きは、答えが食い違った人・予定のある人・もう続けている人だけ
+const tsugi=()=>go(R().length||S.kuichigai(s.a)?"tsuzuki":"yotei");
+// 天音の言葉のあとに並べる、あなたの今日・今週・来週・今月・今年
+const unsei=()=>el("section",{className:"box unsei"},el("h2",{textContent:yobi()+"あなたの今日・今週・来週・今月・今年"}),P("ここからは、生年月日から見る占いです。上の六つの答えとは別に数えています。","small"),...UNSEI.hako({umare:s.umare,now:new Date(ima())}));
+const mukuP=()=>{const h=UNSEI.mukuHi(s.umare,new Date(ima()),s.yaru);return el("p",{className:"small muku",textContent:`始めるのに向く日は、${h.hi}。${h.na}の波が、この一週間でいちばん高い日です。`})};
+const naraberu=()=>el("div",{className:"box ato"},el("h3",{textContent:"これまでの卦"}),el("table",{},el("tr",{},["日","いまのあなた","向かう先"].map(x=>el("th",{textContent:x}))),R().map(r=>el("tr",{},[hi(r.t),...(r.kt?[KEKOTOBA[r.kt[0]].a,KEKOTOBA[r.kt[1]].a]:["—","—"])].map(x=>el("td",{textContent:x}))))));
+function go(v,p={},shizuka){Object.assign(s,p,{v});V.dataset.g=S.erabu(s.dai).g;E=S.E;V.replaceChildren(...G[v]().filter(Boolean));$("scene").hidden=v!=="home";
+  if(shizuka)return;scrollTo(0,0);const m=$("midashi");if(m)m.focus({preventScroll:true})}
+const KT=KATACHO,DZ=["koi","shigoto","tsuzuke"].map(id=>S.DAI[id]),DS=DZ.flatMap(d=>Object.values(d.T.DETEN)),KN=DZ.reduce((n,d)=>n+d.T.KATA.length,0);$("kazu").textContent=`${DS.length}本の記事を読み、恋・仕事・続けてきたことの${KN}の状況と、背中を押す言い方にまとめました（${KT.HI}に確認）。文は写さず、天音の言葉で書いています。よくある割合を調べた統計ではありません。`;
+$("deten").append(...DS.map(([n,u])=>el("li",{},el("a",{href:u,target:"_blank",rel:"noopener",textContent:n}))));
+go("home",{},true);
+}
+</script></body></html>
